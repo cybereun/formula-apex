@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 188" role="img" aria-label="Formula Apex">
+<g transform="translate(42 1) skewX(-14)" fill="#ffffff" fill-rule="evenodd">
+<path d="M0 0h48v9H13v7h31v9H13v14H0zM81 0h27q12 0 12 11v17q0 11-12 11H81q-12 0-12-11V11Q69 0 81 0m1 10v19h25V10zM142 0h39q11 0 11 10v7q0 8-9 9l11 13h-16l-10-12h-13v12h-13zm13 9v9h23V9zM215 0h18l12 24 13-24h17v39h-12V14l-14 25h-9l-13-25v25h-12zM297 0h13v29h24V0h13v28q0 11-12 11h-26q-12 0-12-11zM370 0h13v29h31v10h-44zM430 39l21-39h17l21 39h-15l-3-7h-23l-4 7zm22-16h14l-7-14z"/>
+</g>
+<g transform="translate(32 58) scale(.926 1) skewX(-14)" fill="#33f3ca" fill-rule="evenodd">
+<path d="M2 126 60 0h62l17 126H96l-2-22H56l-9 22zm67-54h23l-4-46zM151 0h100q21 0 21 20v46q0 22-22 22h-58v38h-41zm41 31v26h39V31zM283 0h112l-10 31h-61v16h56v30h-56v18h66l-8 31h-99zM401 0h45l23 36 28-36h44l-51 64 41 62h-47l-21-34-28 34h-45l54-65z"/>
+</g></svg>
