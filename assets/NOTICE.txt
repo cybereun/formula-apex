@@ -1,0 +1,55 @@
+Formula Apex / Coastal Series
+The AX car design, circuits, fictional livery, user interface and synthesised sounds were created for this project.
+Mesh creation uses Blender 5.2 LTS. Fonts are read from the Windows system at runtime, no font files are bundled.
+
+Textures and sky from Poly Haven, CC0 1.0
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky  (Greg Zaal, Jarod Guest)
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/grass_path_2
+https://polyhaven.com/a/rock_face_03
+
+raylib 5.5 (zlib license) https://github.com/raysan5/raylib/releases/tag/5.5
+
+Copyright (c) 2013-2024 Ramon Santamaria (@raysan5)
+
+This software is provided "as-is", without any express or implied warranty. In no event 
+will the authors be held liable for any damages arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose, including commercial 
+applications, and to alter it and redistribute it freely, subject to the following restrictions:
+
+  1. The origin of this software must not be misrepresented; you must not claim that you 
+  wrote the original software. If you use this software in a product, an acknowledgment 
+  in the product documentation would be appreciated but is not required.
+
+  2. Altered source versions must be plainly marked as such, and must not be misrepresented
+  as being the original software.
+
+  3. This notice may not be removed or altered from any source distribution.
+Copyright (c) 2002-2006 Marcus Geelnard
+
+Copyright (c) 2006-2019 Camilla Löwy
+
+This software is provided 'as-is', without any express or implied
+warranty. In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would
+   be appreciated but is not required.
+
+2. Altered source versions must be plainly marked as such, and must not
+   be misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source
+   distribution.
+
+
+The crowd, tree and distant coastal textures (data/stands.png, data/canopy.png and data/headland.png) are original AI-generated scenery produced for this project with OpenAI image generation. Prompts are included in art/lookdev/prompts.md in the source project.
